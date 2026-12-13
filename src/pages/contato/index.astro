@@ -1,10 +1,14 @@
 ---
 import Layout from '../../layouts/Layout.astro'
 import Container from '../../components/Container.astro'
-import Form from './components/Form.astro'
+import Form from '../../components/ContactForm.astro'
 ---
 
-<Layout title="Contato - Informant">
+<Layout
+  title="Contato - Informant"
+  description="Fale com a Informant e solicite um orçamento para o desenvolvimento do seu app, site ou plataforma. Período de teste sem riscos e sem taxas ocultas."
+>
+  <link slot="head" rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <Container>
     <h1>Vamos fazer algo incrível juntos!</h1>
     <p>Acreditamos que as ideias mais criativas são tão valiosas quanto a forma como são executadas.</p>

@@ -7,7 +7,7 @@ import Spacer from '../../components/Spacer.astro'
 
 const menu = [
   {
-    title: 'Desenvolvomento ponta-a-ponta',
+    title: 'Desenvolvimento ponta-a-ponta',
     icon: '/images/icons/icon-idea.png',
     link: '#main',
     links: [
@@ -37,7 +37,7 @@ const menu = [
       },
       {
         label: 'Comunicação clara',
-        anchor: 'calls'
+        anchor: 'comunication'
       },
       {
         label: 'Transparência',
@@ -54,7 +54,10 @@ const menu = [
 ]
 ---
 
-<Layout title="Desenvolvimento ponta-a-ponta - Informant">
+<Layout
+  title="Desenvolvimento de software ponta a ponta - Informant"
+  description="Do conceito ao lançamento: time dedicado, design centrado no usuário, desenvolvimento ágil com Scrum, suporte e manutenção do seu software."
+>
   <PageMenu menu={menu} />
   <section class="page">
     <Container>

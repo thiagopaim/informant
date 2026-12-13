@@ -7,13 +7,13 @@ import Spacer from '../../components/Spacer.astro'
 
 const menu = [
   {
-    title: 'Desenvolvomento de apps',
+    title: 'Desenvolvimento de apps',
     icon: '/images/icons/icon-launch.png',
     link: '/o-que-fazemos/desenvolvimento-apps',
     links: []
   },
   {
-    title: 'Desenvolvomento Web',
+    title: 'Desenvolvimento Web',
     icon: '/images/icons/icon-world.png',
     link: '/o-que-fazemos/desenvolvimento-web',
     links: []
@@ -24,7 +24,7 @@ const menu = [
     link: '#main',
     links: [
       {
-        label: 'Compreensãp do problema',
+        label: 'Compreensão do problema',
         anchor: 'compreention',
       },
       {
@@ -40,7 +40,10 @@ const menu = [
 ]
 ---
 
-<Layout title="UI/UX Design - Informant">
+<Layout
+  title="UI/UX Design - Informant"
+  description="Design UI/UX centrado no usuário: entendimento do problema, protótipos interativos para validação e interfaces de alta fidelidade para web e mobile."
+>
   <PageMenu menu={menu} />
   <section class="page">
     <Container>
@@ -54,9 +57,9 @@ const menu = [
   <section class="page">
     <Container>
       <h2 id="compreention">Compreensão do problema</h2>
-      <p>O primeiro passo para construção um produto incrível começa ao identificar os requisitos de negócio e também os problemas que precisam ser resolvidos para criar uma estratégia de design impecável.</p>
+      <p>O primeiro passo para construção de um produto incrível começa ao identificar os requisitos de negócio e também os problemas que precisam ser resolvidos para criar uma estratégia de design impecável.</p>
       <Spacer my="5" />
-      <h2 id="back">Validação do design</h2>
+      <h2 id="validation">Validação do design</h2>
       <p>Transforme sua ideia em uma experiência do usuário inspiradora e veja-a em ação com protótipos e fluxos de navegação totalmente interativos, para então validar com seus clientes e investidores. É uma maneira de reduzir riscos, aumentar a produtividade e também priorizar os recursos do produto de maneira rápida e fácil.</p>
       <Spacer my="5" />
       <h2 id="interface">Interfaces de alta fidelidade</h2>

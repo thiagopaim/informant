@@ -7,7 +7,7 @@ import Spacer from '../../components/Spacer.astro'
 
 const menu = [
   {
-    title: 'Desenvolvomento de apps',
+    title: 'Desenvolvimento de apps',
     icon: '/images/icons/icon-launch.png',
     link: '#main',
     links: [
@@ -16,7 +16,7 @@ const menu = [
         anchor: 'ios'
       },
       {
-        label: 'Desenvolvimento Andoird',
+        label: 'Desenvolvimento Android',
         anchor: 'android'
       },
       {
@@ -26,7 +26,7 @@ const menu = [
     ]
   },
   {
-    title: 'Desenvolvomento Web',
+    title: 'Desenvolvimento Web',
     icon: '/images/icons/icon-world.png',
     link: '/o-que-fazemos/desenvolvimento-web',
     links: []
@@ -40,14 +40,17 @@ const menu = [
 ]
 ---
 
-<Layout title="Desenvolvimento de apps - Informant">
+<Layout
+  title="Desenvolvimento de apps iOS e Android - Informant"
+  description="Desenvolvimento de aplicativos nativos iOS (Swift) e Android (Kotlin) e multiplataforma com React Native, com abordagem Lean e Agile."
+>
   <PageMenu menu={menu} />
   <section class="page">
     <Container>
       <h1 id="main">Desenvolvimento de apps</h1>
-      <p>Você possui uma ideia de negócio, mas não possui um time de desenvolvimento altamente qualificada para construí-la?</p>
+      <p>Você possui uma ideia de negócio, mas não possui um time de desenvolvimento altamente qualificado para construí-la?</p>
       <p>Uma ótima estratégia é terceirizar com um parceiro experiente que realize desenvolvimento de software confiável e economicamente viável para que você possa ter tempo de atender às outras necessidades do seu negócio.</p>
-      <p>Independemente se você está pensando em criar um App utilizando tecnologia nativa ou híbrida para o desenvolvimento, integramos a tecnologia de ponta com a dedicação de profissionais altamente qualificados e uma abordagem Lean e Agile para criar aplicativos fluidos e funcionais.</p>
+      <p>Independentemente se você está pensando em criar um App utilizando tecnologia nativa ou híbrida para o desenvolvimento, integramos a tecnologia de ponta com a dedicação de profissionais altamente qualificados e uma abordagem Lean e Agile para criar aplicativos fluidos e funcionais.</p>
     </Container>
   </section>
   <Banner text="Crie um novo aplicativo que as pessoas vão amar. Sabemos o que é necessário para construir apps de alta qualidade." />

@@ -72,7 +72,7 @@ const howWeDo = [
     icon: '/images/icons/icon-idea.png',
     title: 'Desenvolvimento ponta a ponta',
     description: 'Quando se tem uma ideia incrível para um produto, mas precisa de um time para torná-la possível. Alocamos uma equipe de experts dedicada para o desenvolvimento e design de toda a aplicação.',
-    link: 'como-fazemos/ponta-a-ponta',
+    link: '/como-fazemos/ponta-a-ponta',
     label: 'Mais sobre desenvolvimento ponta a ponta'
   },
   {
@@ -91,7 +91,7 @@ const carousel = [
     client: 'Rede Globo',
     title: 'Academia da Carne',
     image: '/images/carousel/academia-da-carne.jpg',
-    description: 'Academia da Carne é uma plataforma especializada  ensinar seus visitantes tudo sobre carne por meio de receitas incríveis e cursos online com chefs renomados. A Academia da Carne foi um dos sites mais visitados no Brasil entre 2016 e 2017 com mais de 10 milhões de visitas por mês e 2 milhões de membros registrados, com fortes elementos de gamificação para inspirar e engajar usuários.',
+    description: 'Academia da Carne é uma plataforma especializada em ensinar seus visitantes tudo sobre carne por meio de receitas incríveis e cursos online com chefs renomados. A Academia da Carne foi um dos sites mais visitados no Brasil entre 2016 e 2017 com mais de 10 milhões de visitas por mês e 2 milhões de membros registrados, com fortes elementos de gamificação para inspirar e engajar usuários.',
   },
   {
     link: '#',
@@ -112,9 +112,32 @@ const carousel = [
     height: '35',
   },
 ]
+
+const organization = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: 'Informant',
+  url: 'https://informant.com.br',
+  logo: 'https://informant.com.br/images/favicon.svg',
+  email: 'contato@informant.com.br',
+  telephone: '+55-47-99904-5517',
+  sameAs: ['https://www.linkedin.com/company/informant/'],
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: 'Rua João Theis, 99 - Atiradores',
+    addressLocality: 'Joinville',
+    addressRegion: 'SC',
+    postalCode: '89203-074',
+    addressCountry: 'BR',
+  },
+}
 ---
 
-<Layout title="Informant">
+<Layout
+  title="Informant | Desenvolvimento de software, apps e web sob medida"
+  description="Especialistas em desenvolvimento web, aplicativos iOS e Android, integrações de APIs e design UI/UX. Mais de 10 anos criando produtos digitais para empresas como Globo, ContaAzul e Guia Bolso."
+>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(organization)} />
   <Hero />
   <Banner links={links} />
   <Feature title="O que fazemos" features={whatWeDo} />

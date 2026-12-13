@@ -19,14 +19,14 @@ const { title, features } = Astro.props
 
 <section class="features">
   <Container>
-    <h1 class="title">{title}</h1>
+    <h2 class="title">{title}</h2>
     {
       features?.length && (
         <div class="wrapper">
           { features.map((item) => (
             <div class="feature">
-              <img width="100%" height="58" class="icon" src={item.icon} alt={item.title} />
-              <h2 class="subtitle">{item.title}</h2>
+              <img width="70" height="58" class="icon" src={item.icon} alt="" loading="lazy" decoding="async" />
+              <h3 class="subtitle">{item.title}</h3>
               <p class="description">{item.description}</p>
               <a class="link" href={item.link}>{item.label}</a>
             </div>
@@ -39,14 +39,37 @@ const { title, features } = Astro.props
 </section>
 
 <style>
+  /* Título da seção: h2 com a mesma aparência do h1 global
+     (a página tem um único h1, no Hero). */
   .title {
+    line-height: 125%;
+    font-size: 2.45rem;
+    padding-top: 0.5rem;
+    margin-bottom: 1.5rem;
     text-align: center;
+    color: var(--color-title);
+
+    @media screen and (max-width: 720px) {
+      font-size: 2rem;
+    }
+
+    @media screen and (max-width: 480px) {
+      font-size: 1.45rem;
+    }
+  }
+
+  .title:before {
+    display: none;
   }
 
   .title:after {
+    content: '';
+    display: block;
     position: relative;
-    margin-right: auto;
-    margin-left: auto;
+    width: 80px;
+    height: 3px;
+    margin: 10px auto 0;
+    background-color: var(--color-primary);
   }
 
   .wrapper {
@@ -69,6 +92,7 @@ const { title, features } = Astro.props
   }
 
   .icon {
+    object-fit: contain;
     max-width: 70px;
     margin: var(--centralize);
   }
