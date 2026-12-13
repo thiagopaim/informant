@@ -20,8 +20,8 @@ const { menu } = Astro.props
 <div class="sticky">
   <div class="menu">
     { menu && menu.map((item) => (
-      <div class="wrapper">
-        <img class="icon" src={item.icon} alt={item.title} />
+      <nav class="wrapper" aria-label={item.title}>
+        <img class="icon" width="30" height="26" src={item.icon} alt="" decoding="async" />
         <a class="title" href={item.link}>
           {item.title}
         </a>
@@ -30,7 +30,7 @@ const { menu } = Astro.props
             {link.label}
           </a>
         ))}
-      </>
+      </nav>
     ))}
   </div>
 </div>
@@ -81,6 +81,7 @@ const { menu } = Astro.props
     position: relative;
     margin-bottom: 5px;
     width: 30px;
+    height: auto;
     left: -5px;
   }
 

@@ -20,11 +20,11 @@ const { text, links } = Astro.props
 <section class="banner">
   <Container>
     <div class="wrapper">
-      { text && (<h2 class="text">{text}</h2>) }
+      { text && (<p class="text">{text}</p>) }
       { links?.length && (
         links.map((item) => (
           <a class="link" href={item.link} rel="noreferrer" target="_blank">
-            <img class="logo" width={item.width} height={item.height} src={item.image} alt={item.alt} />
+            <img class="logo" width={item.width} height={item.height} src={item.image} alt={item.alt} loading="lazy" decoding="async" />
           </a>
         ))
       )}
@@ -56,6 +56,14 @@ const { text, links } = Astro.props
     line-height: 140%;
     color: var(--color-background);
 
+    &:before {
+      content: '';
+      display: block;
+      width: 30px;
+      height: 2px;
+      margin: 0 0 10px;
+      background-color: var(--color-primary);
+    }
 
     @media screen and (max-width: 720px) {
       font-size: 1.25rem;

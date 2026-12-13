@@ -23,7 +23,7 @@ const links = [
   {
     link: "https://www.mastercard.com.br/",
     image: "/images/companies/logo-mastercard.png",
-    alt: 'MasterCard',
+    alt: 'Mastercard',
     width: '140',
     height: '28',
   },
@@ -49,7 +49,7 @@ const whatWeDo = [
     title: 'Aplicativos',
     description: 'Nós criamos excelentes aplicativos para Android/iOS utilizando tecnologia de ponta, desenvolvemos soluções fáceis de usar para transformar suas ideias em produtos de sucesso.',
     link: '/o-que-fazemos/desenvolvimento-apps',
-    label: 'Mais sobre desenvolvimento apps'
+    label: 'Mais sobre desenvolvimento de apps'
   },
   {
     icon: '/images/icons/icon-world.png',
@@ -72,7 +72,7 @@ const howWeDo = [
     icon: '/images/icons/icon-idea.png',
     title: 'Desenvolvimento ponta a ponta',
     description: 'Quando se tem uma ideia incrível para um produto, mas precisa de um time para torná-la possível. Alocamos uma equipe de experts dedicada para o desenvolvimento e design de toda a aplicação.',
-    link: 'como-fazemos/ponta-a-ponta',
+    link: '/como-fazemos/ponta-a-ponta',
     label: 'Mais sobre desenvolvimento ponta a ponta'
   },
   {
@@ -91,15 +91,15 @@ const carousel = [
     client: 'Rede Globo',
     title: 'Academia da Carne',
     image: '/images/carousel/academia-da-carne.jpg',
-    description: 'Academia da Carne é uma plataforma especializada  ensinar seus visitantes tudo sobre carne por meio de receitas incríveis e cursos online com chefs renomados. A Academia da Carne foi um dos sites mais visitados no Brasil entre 2016 e 2017 com mais de 10 milhões de visitas por mês e 2 milhões de membros registrados, com fortes elementos de gamificação para inspirar e engajar usuários.',
+    description: 'Academia da Carne é uma plataforma especializada em ensinar seus visitantes tudo sobre carne por meio de receitas incríveis e cursos online com chefs renomados. A Academia da Carne foi um dos sites mais visitados no Brasil entre 2016 e 2017 com mais de 10 milhões de visitas por mês e 2 milhões de membros registrados, com fortes elementos de gamificação para inspirar e engajar usuários.',
   },
   {
     link: '#',
-    type: 'web, ios, android',
+    type: 'web, iOS, Android',
     client: '',
     title: 'ContaAzul',
     image: '/images/carousel/contaazul.jpg',
-    description: 'ContaAzul é a principal fornecedora de soluções de controle financeiro e contabilidade para pequenas e médias empresas no Brasil. Desenvolvida e inicialmente lançada no mercado pela Informant após um programa de incubação da 500Startups, a ContaAzul se tornou uma das startups que mais crescem no Brasil. Continuamos trabalhando juntos como um time estendido para desenvolver e manter seus aplicativos Android/IOS e suas integrações de APIs com parceiros.',
+    description: 'ContaAzul é a principal fornecedora de soluções de controle financeiro e contabilidade para pequenas e médias empresas no Brasil. Desenvolvida e inicialmente lançada no mercado pela Informant após um programa de incubação da 500 Startups, a ContaAzul se tornou uma das startups que mais crescem no Brasil. Continuamos trabalhando juntos como um time estendido para desenvolver e manter seus aplicativos Android/iOS e suas integrações de APIs com parceiros.',
   },
   {
     link: '#',
@@ -107,14 +107,37 @@ const carousel = [
     client: '',
     title: 'Guia Bolso',
     image: '/images/carousel/guiabolso.jpg',
-    description: 'Guia Bolso é a principal plataforma de finanças pessoais do Brasil, com mais de 5 milhões de usuários no seu aplicativo nº1 de finanças e marketplace de crédito para o consumidor. No começo da jornada da startup, eles pediram apoio à Informant para construir um produto mínimo viável (MVP) baseado na mentalidade enxuta e ágil para acelerar a validação do seu produto no mercado. A Informant também realizou a transferência de conhecimento tecnológico e processos de desenvolvimento ao cliente, consolidando assim uma parceria bem-sucedida.',
+    description: 'Guia Bolso é a principal plataforma de finanças pessoais do Brasil, com mais de 5 milhões de usuários no seu aplicativo nº 1 de finanças e marketplace de crédito para o consumidor. No começo da jornada da startup, eles pediram apoio à Informant para construir um produto mínimo viável (MVP) baseado na mentalidade enxuta e ágil para acelerar a validação do seu produto no mercado. A Informant também realizou a transferência de conhecimento tecnológico e processos de desenvolvimento ao cliente, consolidando assim uma parceria bem-sucedida.',
     width: '185',
     height: '35',
   },
 ]
+
+const organization = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: 'Informant',
+  url: 'https://informant.com.br',
+  logo: 'https://informant.com.br/images/favicon.svg',
+  email: 'contato@informant.com.br',
+  telephone: '+55-47-99904-5517',
+  sameAs: ['https://www.linkedin.com/company/informant/'],
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: 'Rua João Theis, 99 - Atiradores',
+    addressLocality: 'Joinville',
+    addressRegion: 'SC',
+    postalCode: '89203-074',
+    addressCountry: 'BR',
+  },
+}
 ---
 
-<Layout title="Informant">
+<Layout
+  title="Informant | Desenvolvimento de software, apps e web sob medida"
+  description="Especialistas em desenvolvimento web, aplicativos iOS e Android, integrações de APIs e design UI/UX. Mais de 10 anos criando produtos digitais para empresas como Globo, ContaAzul e Guia Bolso."
+>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(organization)} />
   <Hero />
   <Banner links={links} />
   <Feature title="O que fazemos" features={whatWeDo} />

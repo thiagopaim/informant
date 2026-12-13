@@ -1,27 +1,27 @@
-<span class="hamburger">
+<span class="hamburger" role="button" tabindex="0" aria-label="Abrir menu" aria-expanded="false">
   <span></span>
   <span></span>
 </span>
 
-<nav class="nav">
+<nav class="nav" aria-label="Menu principal">
   <span class="link">
     O que fazemos
     <div class="submenu">
       <a class="sublink" href="/o-que-fazemos/desenvolvimento-apps">
         <span>
-          <img width="40" height="100%" src="/images/icons/icon-launch.png" alt="Desenvolviento de apps">
+          <img width="40" height="34" src="/images/icons/icon-launch.png" alt="" decoding="async">
         </span>
         Desenvolvimento de apps
       </a>
       <a class="sublink" href="/o-que-fazemos/desenvolvimento-web">
         <span>
-          <img width="40" height="100%" src="/images/icons/icon-world.png" alt="Desenvolviento web">
+          <img width="40" height="34" src="/images/icons/icon-world.png" alt="" decoding="async">
         </span>
         Desenvolvimento web
       </a>
       <a class="sublink" href="/o-que-fazemos/ui-ux-design">
         <span>
-          <img width="40" height="100%" src="/images/icons/icon-person.png" alt="UX/UI Design">
+          <img width="40" height="34" src="/images/icons/icon-person.png" alt="" decoding="async">
         </span>
         UI/UX Design
       </a>
@@ -32,13 +32,13 @@
     <div class="submenu">
       <a class="sublink" href="/como-fazemos/ponta-a-ponta">
         <span>
-          <img width="40" height="100%" src="/images/icons/icon-idea.png" alt="Desenvolvimento ponta a ponta">
+          <img width="40" height="34" src="/images/icons/icon-idea.png" alt="" decoding="async">
         </span>
         Desenvolvimento ponta a ponta
       </a>
       <a class="sublink" href="/como-fazemos/extensao-time">
         <span>
-          <img width="40" height="100%" src="/images/icons/icon-people.png" alt="Extensão do seu time">
+          <img width="40" height="34" src="/images/icons/icon-people.png" alt="" decoding="async">
         </span>
         Extensão do seu time
       </a>
@@ -57,8 +57,17 @@
 
 <script>
   const hamburger = document.querySelector('.hamburger')
-  hamburger?.addEventListener('click', () => {
-    hamburger?.classList.toggle('active')
+  const toggleMenu = () => {
+    const active = hamburger?.classList.toggle('active')
+    hamburger?.setAttribute('aria-expanded', String(Boolean(active)))
+  }
+  hamburger?.addEventListener('click', toggleMenu)
+  hamburger?.addEventListener('keydown', (event) => {
+    const { key } = event as KeyboardEvent
+    if (key === 'Enter' || key === ' ') {
+      event.preventDefault()
+      toggleMenu()
+    }
   })
 </script>
 

@@ -7,7 +7,7 @@ import Spacer from '../../components/Spacer.astro'
 
 const menu = [
   {
-    title: 'Desenvolvomento ponta-a-ponta',
+    title: 'Desenvolvimento ponta a ponta',
     icon: '/images/icons/icon-idea.png',
     link: '#main',
     links: [
@@ -28,7 +28,7 @@ const menu = [
         anchor: 'support'
       },
       {
-        label: 'Qualidade de código',
+        label: 'Qualidade do código',
         anchor: 'quality'
       },
       {
@@ -37,7 +37,7 @@ const menu = [
       },
       {
         label: 'Comunicação clara',
-        anchor: 'calls'
+        anchor: 'communication'
       },
       {
         label: 'Transparência',
@@ -54,13 +54,16 @@ const menu = [
 ]
 ---
 
-<Layout title="Desenvolvimento ponta-a-ponta - Informant">
+<Layout
+  title="Desenvolvimento de software ponta a ponta - Informant"
+  description="Do conceito ao lançamento: time dedicado, design centrado no usuário, desenvolvimento ágil com Scrum, suporte e manutenção do seu software."
+>
   <PageMenu menu={menu} />
   <section class="page">
     <Container>
-      <h1 id="main">Desenvolvimento ponta-a-ponta</h1>
-      <p>Podemos iniciar o desenvolvimento na etapa que precisar, desde a idéia de um novo produto ou personalização inteligente de plataformas pré-desenvolvidas até a criação de um produto por completo.</p>
-      <p>Informant é um parceiro experiente para fornecer soluções de software confiáveis a um ótimo custo benefício para ajudar a alcançar as metas e objetivos mais ambiciosos da sua empresa.</p>
+      <h1 id="main">Desenvolvimento ponta a ponta</h1>
+      <p>Podemos iniciar o desenvolvimento na etapa que precisar, desde a ideia de um novo produto ou personalização inteligente de plataformas pré-desenvolvidas até a criação de um produto por completo.</p>
+      <p>Informant é um parceiro experiente para fornecer soluções de software confiáveis a um ótimo custo-benefício para ajudar a alcançar as metas e objetivos mais ambiciosos da sua empresa.</p>
     </Container>
   </section>
   <Banner text="Concentre-se em construir seu negócio enquanto nós nos concentramos no design e desenvolvimento do seu software." />
@@ -68,16 +71,16 @@ const menu = [
     <Container>
       <h2 class="clean">Nossa abordagem geral segue os seguintes passos:</h2>
       <h2 id="formation">Formação de um time estável</h2>
-      <p>Alocamos profissionais para trabalharem no seu produto de acordo com suas necessidades e às prioridades e prazos do projeto.</p>
+      <p>Alocamos profissionais para trabalharem no seu produto de acordo com suas necessidades e com as prioridades e os prazos do projeto.</p>
       <Spacer my="5" />
       <h2 id="design">Design centrado no usuário</h2>
       <p>Nós colaboramos com seu time para aprender tudo o que podemos sobre as necessidades do seu negócio e produto. Um designer trabalhará com wireframes para rapidamente iterar sobre as ideias que geramos com você para assim definir o visual e o fluxo da nova aplicação resultando em interfaces deslumbrantes.</p>
       <Spacer my="5" />
       <h2 id="development">Desenvolvimento ágil de software</h2>
-      <p>Nosso processo é baseado na metodologia Scrum e no manifesto ágil, alavancado por interações incrementais e entregas contínuas para atender a todas as necessidades do cliente com rápida resposta a mudanças, entregamos softwares de alta qualidade assegurando um processo de desenvolvimento harmonioso e eficiente.</p>
+      <p>Nosso processo é baseado na metodologia Scrum e no manifesto ágil, alavancado por iterações incrementais e entregas contínuas para atender a todas as necessidades do cliente com rápida resposta a mudanças, entregamos softwares de alta qualidade assegurando um processo de desenvolvimento harmonioso e eficiente.</p>
       <Spacer my="5" />
       <h2 id="support">Suporte e manutenção</h2>
-      <p>Somos extremamente rígidos em relação a qualidade. Nossos períodos beta nos permitem encontrar bugs e problemas, refinar os aplicativos até estarem perfeitos, além de assegurar resultados que nos surpreendam de forma positiva. Podemos oferecer suporte para aplicativos de clientes mesmo depois do seu lançamento.</p>
+      <p>Somos extremamente rígidos em relação à qualidade. Nossos períodos beta nos permitem encontrar bugs e problemas, refinar os aplicativos até estarem perfeitos, além de assegurar resultados que nos surpreendam de forma positiva. Podemos oferecer suporte para aplicativos de clientes mesmo depois do seu lançamento.</p>
     </Container>
   </section>
   <Banner text="Aumente a produtividade e desenvolva softwares mais eficientemente." />
@@ -90,11 +93,11 @@ const menu = [
       <h2 id="calls">Reuniões semanais</h2>
       <p>Reuniões presenciais ou remotas para definir o escopo da entrega de cada recurso e manter o acompanhamento das atividades do projeto com checkpoints diários.</p>
       <Spacer my="5" />
-      <h2 id="comunication">Comunicação clara</h2>
+      <h2 id="communication">Comunicação clara</h2>
       <p>Estaremos sempre disponíveis para conversar e fornecer suporte por meio de ferramentas de comunicação como Slack, Appear In e Skype durante todo o projeto. Problemas podem ser resolvidos mais rápido quando seu time estendido está disponível quando você mais precisa.</p>
       <Spacer my="5" />
       <h2 id="transparency">Transparência</h2>
-      <p>Nossos clientes recebem um relatório  mensal detalhado sobre como os esforços/tempo foram gastos, dando controle em relação ao trabalho que está sendo feito garantindo total transparência das horas faturadas.</p>
+      <p>Nossos clientes recebem um relatório mensal detalhado sobre como os esforços/tempo foram gastos, dando controle em relação ao trabalho que está sendo feito garantindo total transparência das horas faturadas.</p>
     </Container>
   </section>
 </Layout>

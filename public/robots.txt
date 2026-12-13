@@ -1,1 +1,4 @@
 User-agent: *
+Allow: /
+
+Sitemap: https://informant.com.br/sitemap.xml
